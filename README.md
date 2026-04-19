@@ -177,7 +177,7 @@ These files are **auto-generated at runtime**:
 ## 👨‍💻 Author
 
 **Rahul Kumar Goyal**
-GitHub: [@your-username](https://github.com/your-username)
+GitHub: [@rahulgoyal1509](https://github.com/rahulgoyal1509)
 
 ---
 
